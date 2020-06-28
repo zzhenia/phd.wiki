@@ -1,1 +1,1 @@
-version tracking for MT1.0 archives
+https://github.com/zzhenia/phd/wiki/200628-MT1.0-bckup
